@@ -11,6 +11,8 @@ space = ask("Available storage in GB: ") * 1024
 speed = ask("Speed in Mbps: ")
 if total > space:
     print("The backup does not fit")
+elif total > space * 0.8:
+    print("The backup fits. Warning: low space")
 else:
     print("The backup fits")
 print("Total size:", total, "MB")
